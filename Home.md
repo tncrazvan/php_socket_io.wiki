@@ -42,7 +42,7 @@ Non siamo ancora pronti per utilizzare i thread paralleli in php. Dobbiamo abili
 `sudo mkdir -p /etc/php/7.0-zts/conf.d/`
 * Creare ed editare il file /etc/php/7.0-zts/conf.d/pthreads.ini, specificando quindi l'estensione da abilitare:<br />
 `extension=pthreads.so`
-* Navigare nella directory di configurazione nel client php<br />
+* Navigare nella directory di configurazione del client php<br />
 `cd /etc/php/7.0-zts/cli/conf.d`
 * Creare un link simbolico al file di configurazione precedentemente modificato
 `ln -s ../../conf.d/pthreads.ini`
