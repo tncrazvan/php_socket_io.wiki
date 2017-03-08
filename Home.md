@@ -44,4 +44,17 @@ Non siamo ancora pronti per utilizzare i thread paralleli in php. Dobbiamo abili
 * Creare un link simbolico al file di configurazione precedentemente modificato
 `ln -s ../../conf.d/pthreads.ini`
 
+### Passo 4/4 (mysqli)
+_Installazione dell'estensione mysqli per php7.0-zts_<br />
+E' importante notare che il nostro ambiente non si serve di un server apache, perciç l'installazione di pacchetti secondari (come LAMPP, XAMPP) non sono necessari, e per questa ragione molte estensioni comuni non sono preinstallate.<br />
+Una di queste estensioni è l'estensione **mysql**.
+
+* Controllo le estensioni diponibili per php7.0-zts<br />
+`apt-cache search php7.0-zts*`
+* Ci interessano 2 estensioni in particolare: **php7.0-zts-mysql** e **php7.0-zts-odbc**
+* Installazione mysql<br />
+`sudo apt-get install php7.0-zts-mysql`
+* Installazione Open Database Connectivity (odbc)<br />
+`sudo apt-get install php7.0-zts-odbc`
+
 #FINE
