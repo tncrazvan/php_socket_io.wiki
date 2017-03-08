@@ -3,7 +3,7 @@ In questa sezione cercherò di spiegare il più chiaro possibile come installare
 **NOTA**: Questa guida è intesa per gli utenti unix (nello specifico è stata testata su Ubuntu 16.04 (Xenial)).
 ***
 
-### Passo 1/4 (Installazione)
+### Passo 1/4 (Installazione Php-zts)
 _Scaricamento Php7.0-zts (Zend Thread Safe) e compilazione dai file di sorgente._
 * Scaricare il pacchetto base en_US utf-8<br />
 `sudo apt-get install -y language-pack-en-base`
