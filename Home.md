@@ -5,7 +5,8 @@ In questa sezione cercherò di spiegare il più chiaro possibile come installare
 
 ### Passo 1/4 (Installazione)
 _Scaricamento Php7.0-zts (Zend Thread Sage) e compilazione dai file di sorgente._
-* `sudo apt-get install -y language-pack-en-base`
+* Scaricare il pacchetto base en_US utf-8<br />
+`sudo apt-get install -y language-pack-en-base`
 * `LC_ALL=en_US.UTF-8`
 * Aggiungere la repository php-zts <br />
  `sudo add-apt-repository ppa:ondrej/php-zts`
