@@ -6,7 +6,7 @@ In questa sezione cercherò di spiegare il più chiaro possibile come installare
 ### Passo 1/4 (Installazione)
 _Scaricamento Php7.0-zts (Zend Thread Sage) e compilazione dai file di sorgente._
 * Aggiungere la repository php-zts <br />
- `add-apt-repository ppa:ondrej/php-zts`
+ `sudo add-apt-repository ppa:ondrej/php-zts`
 * Aggiornare le repo<br />
   `sudo apt-get update`
 * Installare php7.0-zts<br />
