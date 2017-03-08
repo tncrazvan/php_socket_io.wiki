@@ -44,7 +44,7 @@ Non siamo ancora pronti per utilizzare i thread paralleli in php. Dobbiamo abili
 `extension=pthreads.so`
 * Navigare nella directory di configurazione del client php<br />
 `cd /etc/php/7.0-zts/cli/conf.d`
-* Creare un link simbolico al file di configurazione precedentemente modificato
+* Creare un link simbolico al file di configurazione precedentemente modificato<br />
 `ln -s ../../conf.d/pthreads.ini`
 
 ### Passo 4/4 (mysqli)
