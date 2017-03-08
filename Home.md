@@ -49,7 +49,7 @@ Non siamo ancora pronti per utilizzare i thread paralleli in php. Dobbiamo abili
 
 ### Passo 4/4 (mysqli)
 _Installazione dell'estensione mysqli per php7.0-zts_<br />
-E' importante notare che il nostro ambiente non si serve di un server apache, perciç l'installazione di pacchetti secondari (come LAMPP, XAMPP) non sono necessari, e per questa ragione molte estensioni comuni non sono preinstallate.<br />
+E' importante notare che il nostro ambiente non utilizza un server apache, perciò l'installazione di pacchetti secondari (come LAMPP, XAMPP) non sono necessari, e per questa ragione molte estensioni comuni non sono preinstallate.<br />
 Una di queste estensioni è l'estensione **mysql**.
 
 * Controllo le estensioni diponibili per php7.0-zts<br />
