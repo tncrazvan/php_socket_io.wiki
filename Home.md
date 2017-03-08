@@ -1,6 +1,6 @@
 # Guida all'installazione
 In questa sezione cercherò di spiegare il più chiaro possibile come installare l'ambiente Php zts (v7.0) e come aggiungere i diversi driver necessari al nostro progetto.<br />
-**NOTA**: Questa guida è intesa per gli utenti unix (nello specifico è stata testata su Ubuntu 16.04 (Xenial).
+**NOTA**: Questa guida è intesa per gli utenti unix (nello specifico è stata testata su Ubuntu 16.04 (Xenial)).
 ***
 
 ### Passo 1/4 (Installazione)
