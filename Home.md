@@ -53,7 +53,7 @@ E' importante notare che il nostro ambiente non utilizza un server apache, perci
 Una di queste estensioni è l'estensione **mysql**.
 * Installo mysql-server<br />
 `sudo apt-get install mysql-server`
-* Configurazione sicuro dell'installazione mysql-server
+* Configurazione sicuro dell'installazione mysql-server<br/>
 `mysql_secure_installation`
 * Controllo le estensioni diponibili per php7.0-zts<br />
 `apt-cache search php7.0-zts*`
