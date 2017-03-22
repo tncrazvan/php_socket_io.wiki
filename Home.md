@@ -60,4 +60,4 @@ Una di queste estensioni è l'estensione **mysql**.
 * Installazione Open Database Connectivity (odbc)<br />
 `sudo apt-get install php7.0-zts-odbc`
 
-**FINE**
+# FINE
