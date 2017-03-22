@@ -48,10 +48,13 @@ Non siamo ancora pronti per utilizzare i thread paralleli in php. Dobbiamo abili
 `sudo ln -s ../../conf.d/pthreads.ini`
 
 ### Passo 4/5 (mysqli)
-_Installazione dell'estensione mysqli per php7.0-zts_<br />
+_Installazione di mysql-server e dell'estensione mysqli per php7.0-zts_<br />
 E' importante notare che il nostro ambiente non utilizza un server apache, perciò l'installazione di pacchetti secondari (come LAMPP, XAMPP) non sono necessari, e per questa ragione molte estensioni comuni non sono preinstallate.<br />
 Una di queste estensioni è l'estensione **mysql**.
-
+* Installo mysql-server<br />
+`sudo apt-get install mysql-server`
+* Configurazione sicuro dell'installazione mysql-server
+`mysql_secure_installation`
 * Controllo le estensioni diponibili per php7.0-zts<br />
 `apt-cache search php7.0-zts*`
 * Ci interessano 2 estensioni in particolare: **php7.0-zts-mysql** e **php7.0-zts-odbc**
