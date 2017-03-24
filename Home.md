@@ -67,7 +67,7 @@ _Procurazione file del server locale in ascolto_
 * Navigo sulla directory home dell'utente<br />
 `cd ~`
 * Mi procuro una copia della repo **php_socket_io**<br />
-`git clone htts://github.com/tncrazvan/php_socket_io.git`
+`git clone https://github.com/tncrazvan/php_socket_io.git`
 * Navigo all'interno della repository<br />
 `cd ~/php_socket_io`
 * Eseguo il dump dei dei database (local e shared)<br />
