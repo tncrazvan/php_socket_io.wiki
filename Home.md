@@ -62,7 +62,7 @@ Una di queste estensioni è l'estensione **mysql**.
 `sudo apt-get install php7.0-zts-mysql`
 * Installazione Open Database Connectivity (odbc)<br />
 `sudo apt-get install php7.0-zts-odbc`
-### Passo 5/5 (server Colabrep)
+### Passo 5/5 (server GlorepSyncIO)
 _Procurazione file del server locale in ascolto_
 * Navigo sulla directory home dell'utente<br />
 `cd ~`
