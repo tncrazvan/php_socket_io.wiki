@@ -7,6 +7,8 @@ In questa sezione cercherò di spiegare il più chiaro possibile come installare
 _Scaricamento Php7.0-zts (Zend Thread Safe) e compilazione dai file di sorgente._
 * Scaricare il pacchetto base en_US utf-8<br />
 `sudo apt-get install -y language-pack-en-base`
+* `sudo locale-gen en_US.UTF-8`
+* `sudo dpkg-reconfigure locales`
 * `LC_ALL=en_US.UTF-8`
 * Aggiungere la repository php-zts <br />
  `sudo add-apt-repository ppa:ondrej/php-zts`
