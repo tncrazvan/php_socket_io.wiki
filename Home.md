@@ -1,5 +1,5 @@
 # Guida all'installazione
-In questa sezione cercherò di spiegare come installare ed eseguire il daemon di sincronizzazione.<br />
+In questa sezione cercherò di spiegare come installare il daemon di sincronizzazione.<br />
 **NOTA**: Questa guida è intesa per gli utenti unix (nello specifico è stata testata su Ubuntu 16.04 Xenial).
 ***
 
