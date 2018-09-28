@@ -3,7 +3,7 @@ In questa sezione cercherò di spiegare come installare ed eseguire il daemon di
 **NOTA**: Questa guida è intesa per gli utenti unix (nello specifico è stata testata su Ubuntu 16.04 Xenial).
 ***
 
-### Passo 1/5 (Installazione Php-cli)
+### Passo 1/3 (Installazione Php-cli)
 * Aggiornare le repository<br />
   `sudo apt-get update`
 * Installare php7.0-cli<br />
@@ -11,7 +11,7 @@ In questa sezione cercherò di spiegare come installare ed eseguire il daemon di
 
 Installazione terminata. A questo punto php è pronto per l'utilizzo.
 
-### Passo 2/5 (mysqli)
+### Passo 2/3 (mysqli)
 _Installazione di mysql-server e dell'estensione mysqli per php7.0_<br />
 E' importante notare che il nostro ambiente non utilizza un server apache, perciò l'installazione di pacchetti secondari (come LAMPP, XAMPP) non sono necessari, e per questa ragione molte estensioni comuni non sono preinstallate.<br />
 Una di queste estensioni è l'estensione **mysql**.
@@ -24,7 +24,8 @@ Una di queste estensioni è l'estensione **mysql**.
 `sudo apt-get install php7.0-mysql`
 * Installazione Open Database Connectivity (odbc)<br />
 `sudo apt-get install php7.0-odbc`
-### Passo 5/5 (clonazione del daemon)
+
+### Passo 3/3 (clonazione del daemon)
 * Navigo sulla directory home dell'utente<br />
 `cd ~`
 * Mi procuro una copia della repo **php_socket_io**<br />
